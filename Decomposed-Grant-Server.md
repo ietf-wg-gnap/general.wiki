@@ -1,0 +1,1 @@
+The Grant Server is composed a multiple components, and the different components are in different trust domains. Therefore the Client request needs to be verified by each component independently.
