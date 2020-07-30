@@ -4,3 +4,4 @@ Please list use cases here, one page per use case.
 * [[Federated Authentication for RDAP ]]
 * [[Decomposed Grant Server]]
 * [[User has account]] at Grant Server
+* [[Decoupled AuthZ Flows]]
