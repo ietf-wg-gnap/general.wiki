@@ -8,3 +8,5 @@ Please list use cases here, one page per use case.
 * [[Authorization Pre Flight]]
 * [[Resource Discovery]]
 * [[Multiple Resource Access]]
+* [[Cross Channel Auth]]
+* [[Client Knows End User]]
