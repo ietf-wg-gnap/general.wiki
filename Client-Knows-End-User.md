@@ -11,5 +11,5 @@ The Client will accept a Citizenship Card as proof of eligibility, or 2 utility 
 
 
 Similar to:
-* [[Decoupled AuthZ Flow]]
+* [[Decoupled AuthZ Flows]]
 * [[ User has account ]] at Grant Server
