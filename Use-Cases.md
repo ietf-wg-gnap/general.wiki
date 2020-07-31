@@ -5,3 +5,4 @@ Please list use cases here, one page per use case.
 * [[Decomposed Grant Server]]
 * [[User has account]] at Grant Server
 * [[Decoupled AuthZ Flows]]
+* [[Authorization Pre Flight]]
