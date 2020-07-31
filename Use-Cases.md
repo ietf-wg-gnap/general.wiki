@@ -6,3 +6,4 @@ Please list use cases here, one page per use case.
 * [[User has account]] at Grant Server
 * [[Decoupled AuthZ Flows]]
 * [[Authorization Pre Flight]]
+* [[Resource Discovery]]
