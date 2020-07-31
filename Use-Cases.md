@@ -7,3 +7,4 @@ Please list use cases here, one page per use case.
 * [[Decoupled AuthZ Flows]]
 * [[Authorization Pre Flight]]
 * [[Resource Discovery]]
+* [[Multiple Resource Access]]
