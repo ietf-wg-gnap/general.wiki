@@ -11,4 +11,6 @@ This list is HTTP specific but similar constraints would be warranted for other 
  
 Each set of directions should be able to be combined with others, so that you can say "do a GET on URL A but a POST on URL B and not the other way around".
 
+This should not cause any extra burden on clients that are pre-programmed to use their access tokens in a particular way, and it should not be a security leak for a client to ignore this direction (ie, the RS should enforce this even if the client gets it wrong).
+
 See also [[Resource Discovery]].
