@@ -10,3 +10,8 @@ Please list use cases here, one page per use case.
 * [[Multiple Resource Access]]
 * [[Cross Channel Auth]]
 * [[Client Knows End User]]
+* [[Split Access Tokens]]
+* [[Directed Access Tokens]]
+* [[Shared Access to Distributed Storage]]
+* [[Redelegation]]
+* [[Key Rotation]]
