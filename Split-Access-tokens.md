@@ -2,4 +2,6 @@ The client makes a request to the AS, but the AS determines that the request spa
 
 Issues: the client would need to be prepared to receive more access tokens than it explicitly asked for, and it would need to know what to do with each token that it received.
 
+This shouldn't be an extra burden on clients that aren't able to deal with split access tokens.
+
 Probably related to [[Directed Access Tokens]] and [[Resource Discovery]].
