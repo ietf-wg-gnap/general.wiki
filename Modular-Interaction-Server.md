@@ -29,10 +29,11 @@ Also the Client details what user consent needs to be asked to the end-user. Cur
 
 This would apply also for more advanced cases (multistep) and would be fully compatible with the core protocol (signing requests, support for OIDC, etc.). 
 
-# Previous art
+# Previous art and other references
 
 In the context of OAuth2, [ory](https://www.ory.sh/hydra/docs/implementing-consent) has developed a modular approach instead of a monolithic architecture. One aspect relates to how UI components are developed in dedicated project. _ORY Kratos has no user interface included. Instead, it defines HTTP flows and APIs that make it simple to write your own UI in a variety of languages and frameworks._
 To see an example implementation: https://github.com/ory/hydra-login-consent-node
 
 In the context of XYZ, https://github.com/acertio/mvp_gnap_interact provides a basic implementation (not complete, but gives a concrete idea).
 
+See also [Decompose GS](https://github.com/ietf-wg-gnap/general/wiki/Decomposed-Grant-Server)
