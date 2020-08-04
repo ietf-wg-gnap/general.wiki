@@ -14,3 +14,4 @@ Please list use cases here, one page per use case.
 * [[Shared Access to Distributed Storage]]
 * [[Redelegation]]
 * [[Key Rotation]]
+* [[Ephemeral Clients]]
