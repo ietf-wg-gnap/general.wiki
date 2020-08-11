@@ -15,4 +15,4 @@ Please list use cases here, one page per use case.
 * [[Redelegation]]
 * [[Key Rotation]]
 * [[Ephemeral Clients]]
-* [[Payments-&-other-single-point-in-time-%22write%22-authorisations]]
+* [[Payments]]
