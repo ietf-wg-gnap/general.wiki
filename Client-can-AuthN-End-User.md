@@ -4,7 +4,7 @@ This use case is relevant when you have a Client capable of strong local auth (l
 
 The following model is envisioned:
 
-###Day 1
+### Day 1
 
 Client to AS: I don't know this end-user, can you AuthN them please?
 AS to EndUser: auth to me with username/password/otp...
