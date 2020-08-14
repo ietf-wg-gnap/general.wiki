@@ -16,3 +16,4 @@ Please list use cases here, one page per use case.
 * [[Key Rotation]]
 * [[Ephemeral Clients]]
 * [[Payments]]
+* [[Multiple Authorization Servers in a single flow]]
