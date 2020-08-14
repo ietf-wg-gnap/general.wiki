@@ -4,17 +4,23 @@ Here are 4 examples:
 
 ### Step up Authentication
 
+In this example the first AS asks another AS (e.g. a Mobile Network Operator that can provide a higher level of assurance) to help perform step up authentication.
+
+```
 Client -> AS1: The user wants to perform a privileged action
 AS1: Authenticates the user, decides that a higher level of assurance is needed for the action
 AS1 -> AS2: Please verify user Y to LoA X
 AS2: Authenticates the user
 AS2 -> AS1: Identity token
 AS1 -> Client: Access Token
+```
 
-In the above example AS2 may be a Mobile Network Operator that can provide a higher level of assurance.
 
 ### Aggregation of multiple AS flows
 
+In this flow AS1 plays the role of an aggregator (in an ideal world of open standards, strict conformance, automated discovery and registration such a role would not be needed - however in the real world there is a commercial case for such aggregation).
+
+```
 Client -> AS1: The user wants to connect to a bank
 AS1 -> User: Which bank do you want to connect to?
 User -> AS1: Bank X
@@ -26,8 +32,11 @@ Client -> RS1: GET /accounts
 RS1: -> RS-BankX GET /accounts
 RS-BankX -> RS1: accounts data
 RS1 -> Client: accounts data
+```
 
 ### Aggregated Claims (OpenID Connect Core)
+
+>  Claims from Claims Provider A are combined with other Claims held by the OpenID provider, with the Claims from Claims Provider A being returned as Aggregated Claims
 
 Further information is here: https://openid.net/specs/openid-connect-core-1_0.html#AggregatedDistributedClaims
 Example ID Token: 
@@ -51,6 +60,8 @@ Example ID Token:
 ```
 
 ### Distributed Claims  (OpenID Connect Core)
+
+>  the OpenID Provider combines Normal Claims that it holds with references to Claims held by two different Claims Providers, B and C, incorporating references to some of the Claims held by B and C as Distributed Claims.
 
 Further information is here: https://openid.net/specs/openid-connect-core-1_0.html#AggregatedDistributedClaims
 Example ID Token: 
