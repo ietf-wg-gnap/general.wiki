@@ -39,6 +39,7 @@ RS1 -> Client: accounts data
 >  Claims from Claims Provider A are combined with other Claims held by the OpenID provider, with the Claims from Claims Provider A being returned as Aggregated Claims
 
 Further information is here: https://openid.net/specs/openid-connect-core-1_0.html#AggregatedDistributedClaims
+
 Example ID Token: 
 
 ```
@@ -64,6 +65,7 @@ Example ID Token:
 >  the OpenID Provider combines Normal Claims that it holds with references to Claims held by two different Claims Providers, B and C, incorporating references to some of the Claims held by B and C as Distributed Claims.
 
 Further information is here: https://openid.net/specs/openid-connect-core-1_0.html#AggregatedDistributedClaims
+
 Example ID Token: 
 
 ```
