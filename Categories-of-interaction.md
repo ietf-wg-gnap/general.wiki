@@ -48,4 +48,4 @@ Here we are also in a multiparty use case, but don't want to wait. We don't expe
 The decision is handled by an automated policy engine: the RO decides on the rules which are used when a user wants to access a resource.
 
 This use case is frequent when there is a hierarchy, e.g. in a corporate environment (employee/manager). 
-It's fairly straightforward to handle using RBAC for instance.  
+It's fairly straightforward to handle using RBAC for instance, but one should also manage the situation when the existing rules should be changed (the typical "reach your administrator" kind of situation) -> how do you do that for consent rules? 
