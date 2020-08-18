@@ -40,7 +40,7 @@ Self sovereign identity (SSI) could help (ex: DIDComm, VC, etc.) manage this use
 ## Consent made by a machine 
 
 ### User != RO and interact_mode = asynchronous
-Here we are also in a multiparty use case, but don't want to wait. We don't expect a direct answer from a human. 
+Here we are also in a multiparty use case, but don't want to wait. We don't expect a direct answer from a human. We don't require that the RO be online.  
 The decision is handled by an automated policy engine: the RO decides on the rules which are used when a user wants to access a resource.
 
 This use case is frequent when there is a hierarchy, e.g. in a corporate environment (employee/manager). 
