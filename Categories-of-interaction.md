@@ -33,8 +33,9 @@ This use case is much more challenging:
 - how do we communicate between the User and the RO? 
 - how do we make sure of the identity of the RO? (e.g. verified credential that the doctor is legit)
 
-This use case is frequent in situations such as healthcare, government, etc.
 Other example: The User is a child using a GC to access a resource, and the RO is a parent the GS gathers authorization from.
+
+This use case is frequent in situations such as healthcare, government, etc.
 There's been some work with UMA2 on similar topics, but mostly for federated resources.
 Self sovereign identity (SSI) could help (ex: DIDComm, VC, etc.) manage this use case in a more consistent way. 
 
