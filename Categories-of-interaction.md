@@ -11,8 +11,8 @@ We classify the cases on 2 axes:
 Currently we use the OAuth2 terms ("User" and "Resource Owner"). 
 But for GNAP we may end-up using more precise terms.
 
-User => we may use "end-user", so that it's clear we're talking about a human
-RO   => we may use "Resource Controller (RC)", since it may or may not be a human (depending on the situation). 
+- User => we may use "end-user", so that it's clear we're talking about a human
+- RO   => we may use "Resource Controller (RC)", since it may or may not be a human (depending on the situation). 
 
 ## Consent made by a human
 
