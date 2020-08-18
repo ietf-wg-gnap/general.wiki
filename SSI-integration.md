@@ -4,11 +4,7 @@ SSI opens many new possibilities, as an alternative or complement to OIDC.
 
 ## Concepts of interest
 
-DID, DIDKey, DPKI
-Well known DIDs
-DIDComm
-Verified Credentials
-Wallets
+DID, DIDKey, DPKI, Well known DIDs, DIDComm, Verified Credentials, Wallets
 
 ## AS on mobile device
 
