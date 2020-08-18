@@ -49,3 +49,4 @@ The decision is handled by an automated policy engine: the RO decides on the rul
 
 This use case is frequent when there is a hierarchy, e.g. in a corporate environment (employee/manager). 
 It's fairly straightforward to handle using RBAC for instance, but one should also manage the situation when the existing rules should be changed (the typical "reach your administrator" kind of situation) -> how do you do that for consent rules? 
+Also in corporate environments, it's quite usual to ask for an automated audit of how the rules are used in practice. 
