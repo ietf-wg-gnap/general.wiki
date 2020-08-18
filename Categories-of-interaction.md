@@ -6,16 +6,6 @@ We classify the cases on 2 axes:
 - Are User and RO the same? (singleparty / multiparty consent)
 - Does the consent happen synchronously or asynchronously? (interact mode)
 
-                 ^ sync
-                 |
-                 |   UNCLEAR
-    WELL         |     
-------------------------------------> singleparty / multiparty consent
-    UNDERSTOOD   |                   
-                 |   POLICY ENGINE
-                 |
-                  async
-
 ## Terminology
 
 Currently we use the OAuth2 terms ("User" and "Resource Owner"). 
