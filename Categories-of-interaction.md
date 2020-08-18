@@ -25,6 +25,8 @@ This use case is well understood.
 
 ### User != RO and interact_mode = synchronous
 Here we are in a multiparty use case (up to N+1 for N resources, in the worst case scenario). We can make the reasoning with 2 parties for simplicity. 
+There needs to be some sort of coordination between the User and the RO.
+
 Example: a patient has a medical appointment with a new doctor.
 The doctor needs to access the medical record of the patient. Here the doctor is the User and the patient is the RO.
 Since they're already interacting face to face (physically or through video), the patient takes his decision (yes/no for each requested item) as soon as the doctor asks him to provide some information. 
