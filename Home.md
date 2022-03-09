@@ -10,3 +10,5 @@
 [Current GNAP Draft](https://www.ietf.org/archive/id/draft-ietf-gnap-core-protocol-09.html)
 
 [[Implementations and Libraries]]
+
+[[Hackaton 113 Goals]]
