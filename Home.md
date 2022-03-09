@@ -11,4 +11,4 @@
 
 [[Implementations and Libraries]]
 
-[[Hackaton 113 Goals]]
+[[Hackathon 113 Goals]]
