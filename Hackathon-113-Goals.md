@@ -27,3 +27,9 @@ GNAP Client successfully receives access token
 Focus: RS
 
 GNAP Client uses token at GNAP RS
+
+
+# Resources
+
+* [Implementations and Libraries](https://github.com/ietf-wg-gnap/general/wiki/Implementations-and-Libraries)
+* [Current GNAP Draft](https://www.ietf.org/archive/id/draft-ietf-gnap-core-protocol-09.html)
