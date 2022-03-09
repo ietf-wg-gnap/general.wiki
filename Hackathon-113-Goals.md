@@ -1,0 +1,29 @@
+# Level 1
+
+Focus: HTTP Message Signatures
+
+GNAP Client sign an HTTP request with `rsa-pss-sha512` algorithm (and RSA key), signature validates at GNAP AS
+
+# Level 2
+
+Focus: Grants
+
+GNAP client successfully starts a grant request at GNAP AS
+
+# Level 3
+
+Focus: Interaction
+
+GNAP AS and Client support redirect start and redirect finish methods
+
+# Level 4
+
+Focus: Tokens
+
+GNAP Client successfully receives access token
+
+# Level 5
+
+Focus: RS
+
+GNAP Client uses token at GNAP RS
