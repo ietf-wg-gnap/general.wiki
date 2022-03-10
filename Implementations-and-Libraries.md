@@ -18,9 +18,17 @@ Deployments:
 
 Source: https://github.com/dskyberg/gnap
 
-Impements: AS, client
+Implements: AS, client
 
 Platform: Rust
+
+##
+
+Source: https://github.com/SUNET/sunet-auth-server
+
+Implements: AS
+
+Platform: Python
 
 # HTTP Sig
 
