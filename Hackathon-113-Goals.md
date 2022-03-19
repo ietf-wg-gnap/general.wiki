@@ -4,11 +4,19 @@ Focus: HTTP Message Signatures
 
 GNAP Client sign an HTTP request with `rsa-pss-sha512` algorithm (and RSA key), signature validates at GNAP AS
 
+Resources:
+
+* https://httpsig.org (Validate your signature here)
+
 # Level 2
 
 Focus: Grants
 
 GNAP client successfully starts a grant request at GNAP AS
+
+Resources:
+
+* https://gnap-as.herokuapp.com (Sample AS you can use to start a grant request at)
 
 # Level 3
 
