@@ -85,6 +85,12 @@ Source: https://www.npmjs.com/package/structured-headers
 
 Platform: JavaScript
 
+##
+
+Source: https://github.com/bakame-php/http-structured-fields
+
+Platform: PHP
+
 
 # Subject Identifiers
 
