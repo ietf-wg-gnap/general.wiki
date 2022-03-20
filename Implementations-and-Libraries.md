@@ -79,6 +79,13 @@ Source: https://github.com/dunglas/httpsfv
 
 Platform: Go
 
+## 
+
+Source: https://www.npmjs.com/package/structured-headers
+
+Platform: JavaScript
+
+
 # Subject Identifiers
 
 ##
