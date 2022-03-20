@@ -30,6 +30,15 @@ Implements: AS
 
 Platform: Python
 
+##
+
+Source: https://github.com/aaronpk/gnap-client-php
+
+Implements: Client
+
+Platform: PHP
+
+
 # HTTP Sig
 
 ##
