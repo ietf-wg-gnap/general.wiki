@@ -14,6 +14,17 @@ Deployments:
    - AS: https://gnap-as.herokuapp.com/
   - Client: https://gnap-c.herokuapp.com/
 
+## 
+
+Source: https://github.com/bspk/oauth.xyz-java
+
+Implements: SPA client
+
+Platform: JavaScript
+
+Deployments:
+  - Client: https://gnap-c.herokuapp.com/spa/
+
 ##
 
 Source: https://github.com/dskyberg/gnap
